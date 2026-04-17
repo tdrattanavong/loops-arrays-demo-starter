@@ -36,7 +36,7 @@ public class Exercises
         System.out.println();
         System.out.println("1) What does this loop do?");
         // in under 20 words describe the purpose of this loop (in your own words)
-        System.out.println("<< write your answer here >>");
+        System.out.println("<< we use this loop to print the numbers 1 to 10 in order with space in between them ");
 
         for (int i = 0; i < 10; i++)
         {
@@ -52,7 +52,7 @@ public class Exercises
         System.out.println();
         System.out.println("2) This loop does not print the number 10, how can you fix it?");
 
-        System.out.println("<< explain your answer here >>");
+        System.out.println("make i less than 11");
 
         // fix the problem
         for (int i = 1; i < 10; i++)
@@ -68,7 +68,7 @@ public class Exercises
         System.out.println();
         System.out.println("3) What does this loop do?");
         // in under 20 words describe the purpose of this loop (in your own words)
-        System.out.println("<< write your answer here >>");
+        System.out.println("counting down");
 
         for (int i = 10; i > 0; i--)
         {
@@ -83,7 +83,7 @@ public class Exercises
         System.out.println();
         System.out.println("4) What does this loop do?");
         // in under 20 words describe the purpose of this loop (in your own words)
-        System.out.println("<< write your answer here >>");
+        System.out.println(" starts from 0 and keeps adding 2 until hits 20 ");
 
         for (int i = 0; i <= 20; i+= 2)
         {
@@ -98,7 +98,7 @@ public class Exercises
         System.out.println();
         System.out.println("5) What does this loop do?");
         // in under 20 words describe the purpose of this loop (in your own words)
-        System.out.println("<< write your answer here >>");
+        System.out.println(" dividing by 2 until the remainder is 0");
 
         for (int i = 0; i <= 20; i++)
         {
@@ -116,7 +116,7 @@ public class Exercises
         System.out.println();
         System.out.println("6) What does this loop do?");
         // in under 20 words describe the purpose of this loop (in your own words)
-        System.out.println("<< write your answer here >>");
+        System.out.println(" prints the first odd value and breaks ");
 
         int[] numbers = {2, 4, 24, 13, 28, 4, 21 };
 
@@ -136,13 +136,13 @@ public class Exercises
         System.out.println();
         System.out.println("7) What does this loop do?");
         // in under 20 words describe the purpose of this loop (in your own words)
-        System.out.println("<< write your answer here >>");
+        System.out.println("skipping even numbers");
 
         int[] numbers = {2, 4, 24, 13, 28, 4, 21 };
 
         for (int i = 0; i < numbers.length; i++)
         {
-            if(i % 2 == 0)
+            if(numbers[i] % 2 == 0)
             {
                 continue;
             }
@@ -160,16 +160,19 @@ public class Exercises
         System.out.println();
         System.out.println("8) This is an infinite loop, how can you fix it?");
 
-        System.out.println("<< explain your answer here >>");
+        System.out.println("Add a system with a yes or no option to ask user to go again or not");
 
         Scanner userInput = new Scanner(System.in);
-        String goAgain = "y";
+        String goAgain = "y"; userInput.nextLine();
 
         // fix the problem
         while (goAgain.equalsIgnoreCase("y"))
         {
             Thread.sleep(500);
             System.out.println("I'm still working");
+
+            System.out.println("Go again? (y/n): ");
+            goAgain = userInput.nextLine();  // user can change it to "n"
         }
 
     }
@@ -180,7 +183,11 @@ public class Exercises
         System.out.println();
         System.out.println("9) Write a loop that prints all numbers form 1 to 50");
 
-        // write your loop here
+        // loop for 1 to 50
+        for (int i = 1; i <= 50; i++)
+        {
+            System.out.println(i);
+        }
 
     }
 
@@ -191,7 +198,8 @@ public class Exercises
         System.out.println("10) Write a loop that prints all EVEN numbers form 1 to 50");
 
         // write your loop here
-
+        for(int i = 2; i <= 50; i+=2)
+            System.out.println(i);
     }
 
     static void exercise11()
